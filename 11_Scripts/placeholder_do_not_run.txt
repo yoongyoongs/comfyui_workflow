@@ -1,0 +1,1 @@
+Placeholder only. Do not run scripts from this project without explicit user confirmation.

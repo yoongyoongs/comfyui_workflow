@@ -1,0 +1,56 @@
+# Models
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+*.bin
+*.onnx
+*.gguf
+
+# Videos and large archives
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm
+*.zip
+*.rar
+*.7z
+*.tar
+*.gz
+
+# Image assets
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+
+# Secrets
+.env
+.env.*
+*.pem
+*.key
+id_rsa
+id_rsa.pub
+secrets/
+credentials/
+api_keys/
+
+# Local cache and generated data
+__pycache__/
+.DS_Store
+Thumbs.db
+.cache/
+logs_raw/
+ComfyUI/models/
+ComfyUI/input/
+ComfyUI/output/
+ComfyUI/temp/
+
+# Allowed by policy:
+# - Markdown documents
+# - Workflow JSON
+# - Small config files
+# - Example path files
+# - Template files
